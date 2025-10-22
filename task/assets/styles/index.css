@@ -1,0 +1,67 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+
+
+
+
+.ContainerShopNew{
+    background:rgba(240, 240, 240, 1); 
+}
+.ContainerShopNew .col1{
+    padding-left: 7.5%;
+}
+.ContainerShopNew .col1 h1{
+    width: 400px;
+    font-size: 3rem;
+    letter-spacing: 0%;
+}
+.ContainerShopNew .col1 p , .ContainerShopNew .col1 button{
+    font-family: Satoshi;
+    letter-spacing: 0%;
+}
+
+
+
+
+
+.ContainerNamesBrands{
+    box-shadow: 0px 0px 20px yellow;
+}
+
+
+
+
+
+.BROWSEs{
+    background: rgba(240, 240, 240, 1);
+    border-radius: 20px;
+    -webkit-border-radius: 20px;
+    -moz-border-radius: 20px;
+    -ms-border-radius: 20px;
+    -o-border-radius: 20px;
+}
+
+
+
+
+
+.ContainerFooter{
+    background: rgba(240, 240, 240, 1);
+    padding-top: 120px;
+}
+
+ul{
+    transform: translateX(-25px);
+    -webkit-transform: translateX(-25px);
+    -moz-transform: translateX(-25px);
+    -ms-transform: translateX(-25px);
+    -o-transform: translateX(-25px);
+}
+ul li{
+    list-style-type: none;
+    line-height: 45px;
+}
